@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung – StegFunk</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0a1628;
+      --ocean: #1a3a5c;
+      --steel: #2e6da4;
+      --foam: #e8f4fd;
+      --sand: #f5f0e8;
+      --text: #1a1a2e;
+      --muted: #5a6a7a;
+      --accent: #2e6da4;
+      --border: #d0dde8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--sand);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 48px 0 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      right: -60px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      border: 60px solid rgba(46,109,164,0.15);
+      pointer-events: none;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: 60%;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 40px solid rgba(46,109,164,0.1);
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--steel);
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 400;
+      line-height: 1.2;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: rgba(255,255,255,0.55);
+      font-size: 14px;
+      font-weight: 300;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 32px 80px;
+    }
+
+    .toc {
+      background: white;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--steel);
+      border-radius: 4px;
+      padding: 28px 32px;
+      margin-bottom: 48px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+    }
+
+    .toc a {
+      color: var(--steel);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--navy);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ocean);
+      margin: 24px 0 8px;
+    }
+
+    p {
+      color: #2a3545;
+      font-size: 15px;
+      margin-bottom: 14px;
+      font-weight: 300;
+    }
+
+    ul, ol {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      font-size: 15px;
+      color: #2a3545;
+      font-weight: 300;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: var(--foam);
+      border: 1px solid #b8d8f0;
+      border-radius: 4px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    .placeholder {
+      background: #fff3cd;
+      border: 1px dashed #f0a500;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #7a5200;
+      font-style: normal;
+    }
+
+    .contact-card {
+      background: var(--navy);
+      color: white;
+      border-radius: 6px;
+      padding: 28px 32px;
+      margin-top: 16px;
+    }
+
+    .contact-card p {
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .contact-card strong {
+      color: white;
+      display: block;
+      margin-bottom: 14px;
+      font-family: 'DM Serif Display', serif;
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      main { padding: 40px 20px 60px; }
+      .header-inner { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo"><span class="logo-dot"></span> StegFunk</div>
+    <h1>Datenschutzerklärung</h1>
+    <p class="subtitle">Zuletzt aktualisiert: März 2026</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="toc">
+    <div class="toc-title">Inhaltsverzeichnis</div>
+    <ol>
+      <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+      <li><a href="#erhobene-daten">Welche Daten wir erheben</a></li>
+      <li><a href="#zweck">Zweck der Verarbeitung</a></li>
+      <li><a href="#rechtsgrundlage">Rechtsgrundlage</a></li>
+      <li><a href="#speicherung">Datenspeicherung & Aufbewahrung</a></li>
+      <li><a href="#weitergabe">Weitergabe an Dritte</a></li>
+      <li><a href="#rechte">Ihre Rechte</a></li>
+      <li><a href="#sicherheit">Datensicherheit</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ol>
+  </div>
+
+  <section id="verantwortlicher">
+    <h2>1. Verantwortlicher</h2>
+    <p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) für die Verarbeitung personenbezogener Daten im Rahmen der iOS-App <strong>StegFunk</strong> ist:</p>
+    <div class="contact-card">
+      <strong>Yacht- &amp; Charterzentrum GmbH</strong>
+      <p>Am Jachthafen 8</p>
+      <p>23774 Heiligenhafen</p>
+      <p>E-Mail: femerling@charterzentrum.de</p>
+      <p>Telefon: <span style="color:rgba(255,255,255,0.4)">Telefon auf Anfrage</span></p>
+    </div>
+  </section>
+
+  <section id="erhobene-daten">
+    <h2>2. Welche Daten wir erheben</h2>
+    <p>StegFunk ist eine B2B-Anwendung zur Verwaltung von Yachten und Flotten. Die App verarbeitet ausschließlich Daten, die im Rahmen des Nutzungsvertrags mit dem jeweiligen Unternehmen (Organisation) anfallen.</p>
+
+    <h3>2.1 Kontodaten</h3>
+    <p>Für die Nutzung der App ist ein Benutzerkonto erforderlich. Dabei werden folgende Daten erhoben:</p>
+    <ul>
+      <li>Vor- und Nachname</li>
+      <li>E-Mail-Adresse</li>
+      <li>Verschlüsseltes Passwort (nicht im Klartext gespeichert)</li>
+      <li>Rolle innerhalb der Organisation (z.B. Admin, Technische Leitung)</li>
+    </ul>
+
+    <h3>2.2 Nutzungsdaten</h3>
+    <p>Im Rahmen der normalen App-Nutzung werden folgende betriebliche Daten verarbeitet, die von Nutzern oder Administratoren eingepflegt werden:</p>
+    <ul>
+      <li>Yachtdaten, Projektdaten, Aufgaben und Wartungsinformationen</li>
+      <li>Kundenstammdaten der jeweiligen Organisation</li>
+      <li>Angebote, Berichte und Inventardaten</li>
+    </ul>
+    <p>Diese Daten sind ausschließlich der jeweiligen Organisation (Mandant) zugeordnet und für andere Organisationen nicht zugänglich.</p>
+
+    <h3>2.3 Technische Daten</h3>
+    <p>Bei der Nutzung der App können technische Verbindungsdaten anfallen (z.B. Zeitstempel von Datenbankabfragen). Diese werden nicht zur Profilbildung genutzt.</p>
+
+    <div class="highlight-box">
+      <p>StegFunk erhebt <strong>keine Standortdaten</strong>, <strong>keine Zahlungsdaten</strong> und <strong>keine Gerätedaten</strong> über das technisch notwendige Mindestmaß hinaus.</p>
+    </div>
+  </section>
+
+  <section id="zweck">
+    <h2>3. Zweck der Verarbeitung</h2>
+    <p>Die erhobenen Daten werden ausschließlich für folgende Zwecke genutzt:</p>
+    <ul>
+      <li>Bereitstellung und Betrieb der StegFunk-App</li>
+      <li>Authentifizierung und Zugriffskontrolle</li>
+      <li>Verwaltung von Yachten, Projekten, Aufgaben und Inventar im Rahmen des Mandantenbetriebs</li>
+      <li>Technischer Support und Fehlerbehebung</li>
+    </ul>
+  </section>
+
+  <section id="rechtsgrundlage">
+    <h2>4. Rechtsgrundlage</h2>
+    <p>Die Verarbeitung personenbezogener Daten erfolgt auf Basis folgender Rechtsgrundlagen der DSGVO:</p>
+    <ul>
+      <li><strong>Art. 6 Abs. 1 lit. b DSGVO</strong> – Vertragserfüllung: Die Verarbeitung ist zur Erbringung der vertraglich vereinbarten Leistungen (Bereitstellung der App) erforderlich.</li>
+      <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> – Berechtigte Interessen: Technischer Betrieb, Sicherheit und Weiterentwicklung der App.</li>
+    </ul>
+  </section>
+
+  <section id="speicherung">
+    <h2>5. Datenspeicherung & Aufbewahrung</h2>
+    <p>Alle Daten werden in der Infrastruktur von <strong>Supabase</strong> gespeichert. Der verwendete Datenbankserver befindet sich in der Region <strong>eu-central-1 (Frankfurt)</strong>.</p>
+    <p>Supabase Inc. verarbeitet Daten auf Basis eines Auftragsverarbeitungsvertrags (Data Processing Agreement, DPA) gemäß Art. 28 DSGVO. Weitere Informationen finden Sie unter <a href="https://supabase.com/privacy" target="_blank" style="color:var(--steel)">supabase.com/privacy</a>.</p>
+
+    <h3>Aufbewahrungsfristen</h3>
+    <p>Personenbezogene Daten werden gelöscht, sobald sie für den Verarbeitungszweck nicht mehr erforderlich sind, spätestens jedoch:</p>
+    <ul>
+      <li>Bei Kündigung des Organisationsvertrags: Löschung aller Daten innerhalb von 30 Tage nach Vertragsende</li>
+      <li>Gesetzliche Aufbewahrungspflichten bleiben unberührt</li>
+    </ul>
+  </section>
+
+  <section id="weitergabe">
+    <h2>6. Weitergabe an Dritte</h2>
+    <p>Eine Weitergabe personenbezogener Daten an Dritte erfolgt nur in folgenden Fällen:</p>
+    <ul>
+      <li><strong>Supabase Inc.</strong> als Auftragsverarbeiter für Datenbankinfrastruktur und Authentifizierung</li>
+      <li>Bei gesetzlicher Verpflichtung (z.B. behördliche Anfragen)</li>
+    </ul>
+    <p>Eine Weitergabe zu Werbezwecken oder der Verkauf von Nutzerdaten findet <strong>nicht statt</strong>.</p>
+  </section>
+
+  <section id="rechte">
+    <h2>7. Ihre Rechte</h2>
+    <p>Als betroffene Person haben Sie gemäß DSGVO folgende Rechte:</p>
+    <ul>
+      <li><strong>Auskunftsrecht</strong> (Art. 15 DSGVO) – Welche Daten wir über Sie gespeichert haben</li>
+      <li><strong>Berichtigungsrecht</strong> (Art. 16 DSGVO) – Korrektur unrichtiger Daten</li>
+      <li><strong>Löschungsrecht</strong> (Art. 17 DSGVO) – „Recht auf Vergessenwerden"</li>
+      <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
+      <li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO)</li>
+      <li><strong>Widerspruchsrecht</strong> (Art. 21 DSGVO)</li>
+    </ul>
+    <p>Zur Ausübung Ihrer Rechte wenden Sie sich an: femerling@charterzentrum.de</p>
+
+    <div class="highlight-box">
+      <p>Sie haben außerdem das Recht, sich bei der zuständigen Datenschutz-Aufsichtsbehörde zu beschweren. Für Deutschland: <a href="https://www.bfdi.bund.de" target="_blank" style="color:var(--steel)">Bundesbeauftragter für den Datenschutz (BfDI)</a>.</p>
+    </div>
+  </section>
+
+  <section id="sicherheit">
+    <h2>8. Datensicherheit</h2>
+    <p>Wir setzen technische und organisatorische Maßnahmen ein, um Ihre Daten gegen unbefugten Zugriff, Verlust oder Missbrauch zu schützen:</p>
+    <ul>
+      <li>Verschlüsselte Übertragung aller Daten via HTTPS/TLS</li>
+      <li>Row Level Security (RLS) in der Datenbank – jede Organisation sieht ausschließlich eigene Daten</li>
+      <li>Rollenbasierte Zugriffskontrolle innerhalb jeder Organisation</li>
+      <li>Passwörter werden ausschließlich in verschlüsselter Form gespeichert</li>
+    </ul>
+  </section>
+
+  <section id="kontakt">
+    <h2>9. Kontakt & Änderungen</h2>
+    <p>Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte kontaktieren Sie uns unter:</p>
+    <div class="contact-card">
+      <strong>Datenschutzanfragen</strong>
+      <p>E-Mail: femerling@charterzentrum.de</p>
+      <p>Yacht- &amp; Charterzentrum GmbH</p>
+      <p>Am Jachthafen 8, 23774 Heiligenhafen</p>
+    </div>
+    <p style="margin-top:
